@@ -1,31 +1,62 @@
-<h1>Hi 👋, I'm Shaila</h1>
+# Shaila Martínez
 
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjVyczd1cXFtYXY3Z3k1NGx2aDNwNmZlNWp5YW0wb2czcGNudnk3dCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ThrM4jEi2lBxd7X2yz/giphy.gif" width="250"/>
+### Administración de Sistemas y Redes | Soporte IT
 
-## 💻 About me
-- 🌱 Always improving myself
-- 🎮 Games • Anime • Reading • Music
-- ☕ Coffee lover
+### Sobre mí
 
-## 🚀 Languages and Tools I Use
-<p align="left">
-<a href="https://www.arduino.cc/" target="_blank"><img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" width="40" style="display:inline-block; margin-right:5px;"/></a>
-<a href="https://aws.amazon.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="40" style="display:inline-block; margin-right:5px;"/></a>
-<a href="https://www.blender.org/" target="_blank"><img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" width="40" style="display:inline-block; margin-right:5px;"/></a>
-<a href="https://www.w3schools.com/cs/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="40" style="display:inline-block; margin-right:5px;"/></a>
-<a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40" style="display:inline-block; margin-right:5px;"/></a>
-<a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40" style="display:inline-block; margin-right:5px;"/></a>
-<a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40" style="display:inline-block; margin-right:5px;"/></a>
-<a href="https://www.photoshop.com/en" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" width="40" style="display:inline-block; margin-right:5px;"/></a>
-<a href="https://www.postgresql.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40" style="display:inline-block; margin-right:5px;"/></a>
-<a href="https://www.python.org" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" style="display:inline-block; margin-right:5px;"/></a>
-<a href="https://unity.com/" target="_blank"><img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" width="40" style="display:inline-block;"/></a>
-</p>
+- Actualmente estoy de becaria en **Hospital Comarcal de Blanes**, dando soporte a usuarios y equipos informáticos.
+- Titulada en **SMX** y actualmente cursando **2º de ASIX** en el Institut Sa Palomera.
+- Me centro principalmente en **administración de sistemas Windows y Linux, redes, servicios de infraestructura y soporte técnico**.
+- Trabajo y experimento con tecnologías como **Active Directory, DNS, DHCP/Kea, BIND, Docker y PowerShell**...
+- Siempre intento ampliar mis conocimientos mediante prácticas, laboratorios y proyectos propios.
 
-### 📫 Contact with me 
-[![Discord](https://img.shields.io/badge/Discord-shaaiix-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/827843991176609803)
+---
 
-  <a href="https://open.spotify.com/user/e7fo5j2djyudjv2nycu4a6nnv">
-    <img src="https://img.shields.io/badge/Spotify-000000?style=for-the-badge&logo=spotify&logoColor=1DB954"/>
-  </a>
-</p>
+## Tecnologías
+
+### Sistemas, redes y servicios
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-003366?style=flat-square&logo=microsoft&logoColor=white)
+![DNS / BIND](https://img.shields.io/badge/DNS%20%2F%20BIND-00599C?style=flat-square)
+![DHCP / Kea](https://img.shields.io/badge/DHCP%20%2F%20Kea-00599C?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Web](https://img.shields.io/badge/Web_Development-0A66C2?style=flat-square)
+
+### Desarrollo y scripting
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
+![XML](https://img.shields.io/badge/XML-0060AC?style=flat-square)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+
+### Herramientas
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+## Proyectos destacados
+
+### [Network and Internet Services](https://github.com/shailamgm/Network-and-Internet-services)
+
+Prácticas y configuraciones relacionadas con servicios de red, administración de sistemas, DNS, DHCP y otros servicios de infraestructura.
+
+### [Proyecto Intermodular ASIX – Hospital](https://github.com/shailamgm/Projecte_intermodular_ASIX_HOSPITAL)
+
+Proyecto relacionado con el ámbito de los sistemas informáticos y las necesidades tecnológicas de un entorno hospitalario.
+
+---
+
+## Contacto
+
+- **Correo:** [shailamgm07@gmail.com](mailto:shailamgm07@gmail.com)
+- **GitHub:** [github.com/shailamgm](https://github.com/shailamgm)
