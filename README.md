@@ -1,11 +1,11 @@
 # Shaila Martínez
 
-### Administración de Sistemas y Redes | Soporte IT
+### Administración de Sistemas y Redes | Soporte IT | Infraestructura IT
 
 ### Sobre mí
 
-- Actualmente estoy de becaria en **Hospital Comarcal de Blanes**, dando soporte a usuarios y equipos informáticos.
-- Titulada en **SMX** y actualmente cursando **2º de ASIX** en el Institut Sa Palomera.
+- Actualmente estoy desarrollando mi experiencia profesional en **CDMON**, trabajando en un **proyecto de empresa** y ampliando mis conocimientos en el ámbito de la informática.
+- Titulada en **SMX** y cursando **2º de ASIX** en el Institut Sa Palomera.
 - Me centro principalmente en **administración de sistemas Windows y Linux, redes, servicios de infraestructura y soporte técnico**.
 - Trabajo y experimento con tecnologías como **Active Directory, DNS, DHCP/Kea, BIND, Docker y PowerShell**...
 - Siempre intento ampliar mis conocimientos mediante prácticas, laboratorios y proyectos propios.
